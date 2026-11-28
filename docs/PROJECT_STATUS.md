@@ -27,7 +27,7 @@ The Spices tab retains its existing category-specific shelf-life calculations an
 
 **Present in the live workbook:** category tracking, date-based freshness, a Home overview, and an automatically calculated shopping list.
 
-**Present in GitHub:** project documentation and agent guidance only.
+**Present in GitHub:** project documentation, a dated changelog, project plan, and agent guidance only.
 
 **Not present or verified here:** a standalone mobile app, app source code, backend, push/SMS/email alerts, or a deployment pipeline. Google Sheets formulas update spreadsheet values; they do not send expiry notifications by themselves.
 

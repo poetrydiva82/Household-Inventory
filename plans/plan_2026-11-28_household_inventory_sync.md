@@ -1,6 +1,6 @@
 # Plan — Household Inventory Repository Sync
 
-Status: ACTIVE
+Status: COMPLETE
 Created: 2026-11-28
 
 ## Goal
@@ -9,7 +9,7 @@ Bring the public `poetrydiva82/Household-Inventory` repository up to date with t
 ## Acceptance criteria
 - Inspect and preserve the existing default branch and files.
 - Add project-specific agent instructions based on the master template, keeping the template's safety and workflow sections while filling in inventory-specific configuration.
-- Update the README and add a concise status document that distinguishes the live Google Sheets implementation from work not yet present in the repository.
+- Update the README, status document, and dated changelog so they distinguish discussion, live Google Sheets behavior, and work not yet present in the repository.
 - Record the current spreadsheet UI and shopping-list behavior accurately.
 - Keep the private workbook URL, household identities, inventory contents, secrets, and personal contact information out of this public repository.
 - Verify the resulting files and commit on the requested repository branch.
@@ -18,6 +18,7 @@ Bring the public `poetrydiva82/Household-Inventory` repository up to date with t
 - `AGENTS.md`
 - `README.md`
 - `docs/PROJECT_STATUS.md`
+- `CHANGELOG.md`
 - `plans/plan_2026-11-28_household_inventory_sync.md`
 
 ## Exclusions
@@ -44,5 +45,6 @@ Bring the public `poetrydiva82/Household-Inventory` repository up to date with t
 - Confirm the default branch points to the new commit and no private data or unsupported implementation claims were added.
 
 ## Current state
-- Plan created before the documentation update.
-- Next: add project-specific guidance and progress documentation, then complete the verification and update this plan's status.
+- Added the project-specific agent agreement, project status, README summary, and dated changelog.
+- Read back repository files and confirmed the documented workbook behavior, QR-code continuity, and public/private data boundary.
+- Repository documentation is current as of 2026-11-28. No application source code, backend, notifications, or deployment existed to sync.

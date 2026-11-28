@@ -6,7 +6,7 @@ A simple QR-accessible household pantry inventory and shopping list.
 
 The working system is a private Google Sheets workbook, with QR labels that open its inventory sections. It currently includes a Home dashboard, freshness tracking and a formula-driven Shopping List.
 
-The GitHub repository contains project documentation and agent guidance; no standalone app source or backend has been added. See [Project Status](docs/PROJECT_STATUS.md) for the current workflow and its limits.
+The GitHub repository contains project documentation and agent guidance; no standalone app source or backend has been added. See [Project Status](docs/PROJECT_STATUS.md) for the current workflow and its limits. The dated [Changelog](CHANGELOG.md) summarizes discussions and verified changes.
 
 ## How the shopping list works
 

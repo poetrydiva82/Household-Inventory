@@ -4,6 +4,9 @@ Dated notes on project discussions and verified changes. Dates describe when the
 
 ## 2026-11-28 — Shopping list and Home view
 
+**Agent:** Codex  
+**Scope:** Google Sheets inventory dashboard and shopping-list workflow; Household-Inventory repository documentation.
+
 ### Discussed
 - Items that are expired, nearly empty, or otherwise due for replacement should show up on a shared shopping list, with the reason visible.
 - The inventory needs a simple, readable interface. The existing Spice List look is the style reference.
@@ -20,6 +23,7 @@ Dated notes on project discussions and verified changes. Dates describe when the
 ### Changed in GitHub
 - Added project-specific `AGENTS.md` rules based on the owner's `agent-rules` template.
 - Updated the README and added the project status, repository sync plan, and this changelog.
+- Added a rule for every agent to label its own changelog entries and new commits.
 
 ### Not changed
 - QR codes and their existing category destinations were left unchanged.

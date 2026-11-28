@@ -2,6 +2,8 @@
 
 Updated: 2026-11-28
 
+Agent contributions are tagged in the dated changelog; new commits should use the same agent-name prefix.
+
 ## Current implementation
 
 The working inventory system is a private Google Sheets workbook. QR labels open the relevant inventory tab. A standalone app or backend is not part of this repository yet.

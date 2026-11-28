@@ -1,6 +1,6 @@
 # Plan — Household Inventory Repository Sync
 
-Status: ACTIVE
+Status: COMPLETE
 Created: 2026-11-28
 
 ## Goal
@@ -46,6 +46,7 @@ Bring the public `poetrydiva82/Household-Inventory` repository up to date with t
 - Confirm the default branch points to the new commit and no private data or unsupported implementation claims were added.
 
 ## Current state
-- Added the project-specific agent agreement, project status, README summary, and dated changelog.
+- Added the project-specific agent agreement, project status, README summary, dated changelog, and agent attribution rules.
 - Read back repository files and confirmed the documented workbook behavior, QR-code continuity, and public/private data boundary.
+- Tagged current Codex work in the changelog and used the agent-name prefix for follow-up commits.
 - Repository documentation is current as of 2026-11-28. No application source code, backend, notifications, or deployment existed to sync.

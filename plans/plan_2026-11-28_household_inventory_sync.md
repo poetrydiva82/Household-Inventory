@@ -1,6 +1,6 @@
 # Plan — Household Inventory Repository Sync
 
-Status: COMPLETE
+Status: ACTIVE
 Created: 2026-11-28
 
 ## Goal
@@ -11,6 +11,7 @@ Bring the public `poetrydiva82/Household-Inventory` repository up to date with t
 - Add project-specific agent instructions based on the master template, keeping the template's safety and workflow sections while filling in inventory-specific configuration.
 - Update the README, status document, and dated changelog so they distinguish discussion, live Google Sheets behavior, and work not yet present in the repository.
 - Record the current spreadsheet UI and shopping-list behavior accurately.
+- Require every agent to tag its own changelog entry and new commits; tag Codex's current work.
 - Keep the private workbook URL, household identities, inventory contents, secrets, and personal contact information out of this public repository.
 - Verify the resulting files and commit on the requested repository branch.
 

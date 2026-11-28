@@ -1,6 +1,6 @@
 # AGENTS.md — Household Inventory Project Agreement
 
-Version: 1.0 | Adapted from `poetrydiva82/agent-rules/AGENTS.md` | 2026-11-28
+Version: 1.1 | Adapted from `poetrydiva82/agent-rules/AGENTS.md` | 2026-11-28
 
 ## 1. Purpose and authority
 These are the project-specific rules for agents working in Household Inventory. Read applicable instructions before planning or editing. The owner makes product, scope and approval decisions. This project copy follows the owner's master agreement; do not modify the master agreement from this repository.
@@ -73,8 +73,15 @@ The owner prefers a free household system. Do not add paid APIs, subscriptions, 
 ## 12. Builds, releases and external actions
 Follow project-specific build, test, versioning and release instructions. Do not terminate unrelated processes or leave unnecessary processes running. Never claim a release, installation, signature, upload or deployment without actual evidence. Publishing, production changes and external notifications require applicable authorization. Use test or sandbox environments where possible.
 
-## 13. Continuity and handoff
+## 13. Continuity, changelog and agent attribution
 Maintain a concise project status record in `docs/PROJECT_STATUS.md` and a dated `CHANGELOG.md`. Record approved decisions, completed work, open issues, relevant paths, verification evidence and the next concrete step. In the changelog, distinguish what was discussed from what was actually changed; use verified change dates and do not infer earlier dates. Keep documentation consistent with actual behavior. Reuse established decisions rather than asking the owner to reconstruct prior conversations. Distinguish proposals from approved requirements. Do not mark a plan complete while required gates remain unverified.
+
+### Agent attribution
+Every agent must tag its own work:
+- In each dated changelog entry it creates or updates, include `**Agent:** <self-reported agent name>` and a concise `**Scope:**` line. Separate discussion from implementation and do not claim another agent's work.
+- Prefix each new commit message with that same agent name, for example `[Codex]`, `[Claude]`, or `[Gemini]`.
+- Use the agent's actual self-reported name. If it cannot be established, use `Unidentified agent` rather than guessing.
+- Do not rewrite old commits to add attribution. Record verified historical attribution in the changelog instead.
 
 ## 14. Stop condition
 When asked to stop, cease edits, builds, launches, commits, pushes and external actions. Preserve current work. Record exact state, changed paths, tests and results, running processes, blockers and the next safe step. Do not continue implementation.
@@ -96,3 +103,4 @@ When asked to stop, cease edits, builds, launches, commits, pushes and external 
 
 ## Change log
 - 1.0 (2026-11-28): Created the household-specific agreement from the owner's master template; documented the current Google Sheets workflow and public/private data boundary.
+- 1.1 (2026-11-28): Required agents to attribute their changelog entries and prefix their new commits.
